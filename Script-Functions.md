@@ -4,6 +4,15 @@ You must end each instruction/function with a semi-colon (;)
 
 There is currently no support for comments because I'm dumb and lazy :)
 
+scripts must be added to the `scripts` dictionary
+such as
+```js
+scripts["myNewScriptId"] = `
+set_character(0);
+set_text("Hello world!");
+wait_input();
+`
+
 # set_character
 Changes the character which:
 - Changes the textbox's name value
