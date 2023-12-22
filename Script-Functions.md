@@ -1,0 +1,69 @@
+# set_character
+Changes the character which:
+- Changes the textbox's name value
+- Changes the textbox's bustup folder location
+```py
+set_character(int id);
+```
+
+#set_text
+Changes the textbox's current text
+```py
+set_text(string text);
+```
+
+#set_emote
+Changes the textbox's character emotion
+```py
+set_emote(string emote);
+```
+
+#wait_input
+Pauses the execution of the script until the player has pressed the standard input button
+```py
+wait_input();
+```
+
+#print
+Prints text to the console
+```py
+print(string text);
+```
+
+#load_script
+Loads a script with the specified id
+```py
+load_script(string id);
+```
+
+#play_sound
+Plays a sound at the given location, relative to the sound/ folder
+```py
+play_sound(string path);
+```
+
+#clear_dialouge
+Clears all dialogue data, not recommended to be used as it causes a flicker
+```py
+clear_dialouge();
+```
+
+#set_bg
+Sets the background image to the specified path, relative to the image/background/ folder
+make sure to include .jpg/.png etc
+```py
+set_bg(string path)
+```
+
+#goto
+Sets the current position of the script to a certain line
+```py
+goto(int position);
+```
+
+#choice
+Sets up a choice, that when selected it will either use goto, or load a new script depending on the result.
+Can have infinite choices as long as it follows the format below.
+```py
+choice(string textOfChoice1, int/string destination1 [int for goto, string for load_script], string textOfChoice2, int/string destination2 ...)
+```
