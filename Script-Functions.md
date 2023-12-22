@@ -11,7 +11,7 @@ scripts["myNewScriptId"] = `
 set_character(0);
 set_text("Hello world!");
 wait_input();
-`
+```
 
 # set_character
 Changes the character which:
