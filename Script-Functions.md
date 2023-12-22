@@ -11,6 +11,7 @@ scripts["myNewScriptId"] = `
 set_character(0);
 set_text("Hello world!");
 wait_input();
+`
 ```
 
 whenever you add a new javascript file in the scripts folder containing your new scripts,
