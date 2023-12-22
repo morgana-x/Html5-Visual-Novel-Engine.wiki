@@ -1,5 +1,9 @@
 See the [demo scripts](https://github.com/morgana-x/Html5-Visual-Novel-Engine/blob/main/script/test_script.js) for more info
 
+You must end each instruction/function with a semi-colon (;)
+
+There is currently no support for comments because I'm dumb and lazy :)
+
 # set_character
 Changes the character which:
 - Changes the textbox's name value
