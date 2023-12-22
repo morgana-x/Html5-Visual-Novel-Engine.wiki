@@ -13,6 +13,31 @@ set_text("Hello world!");
 wait_input();
 ```
 
+whenever you add a new javascript file in the scripts folder containing your new scripts,
+make sure to add them to the html document under `<script src="script.js"></script>`
+
+example
+```html
+<html lang="ja-jp" \>
+	<meta charset="utf-8">
+	<body>
+		<canvas style="position: absolute;
+	top: 0;
+	left: 0;" id ="canvas"></canvas>
+		<script src="language.js"></script>
+		<script src="translation.js"></script>
+		<script src="dialouge.js"></script>
+		<script src="load_asset.js"></script>
+		<script src="character.js"></script>
+		<script src="render.js"></script>
+		<script src="script.js"></script>
+		<script src="script/test_script.js"></script>
+		<script src="input.js"></script>
+		<script src="main.js"></script>
+	<body>
+</html>
+```
+
 # set_character
 Changes the character which:
 - Changes the textbox's name value
