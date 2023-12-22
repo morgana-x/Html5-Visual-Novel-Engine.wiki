@@ -1,3 +1,5 @@
+See the [demo scripts](https://github.com/morgana-x/Html5-Visual-Novel-Engine/blob/main/script/test_script.js) for more info
+
 # set_character
 Changes the character which:
 - Changes the textbox's name value
