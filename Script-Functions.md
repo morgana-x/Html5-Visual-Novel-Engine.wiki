@@ -120,7 +120,7 @@ clear_dialouge();
 Sets the background image to the specified path, relative to the image/background/ folder
 make sure to include .jpg/.png etc
 ```py
-set_bg(string path)
+set_bg(string path);
 ```
 
 # goto
@@ -133,5 +133,5 @@ goto(int position);
 Sets up a choice, that when selected it will either use goto, or load a new script depending on the result.
 Can have infinite choices as long as it follows the format below.
 ```py
-choice(string textOfChoice1, int/string destination1 [int for goto, string for load_script], string textOfChoice2, int/string destination2 ...)
+choice(string textOfChoice1, int/string destination1 [int for goto, string for load_script], string textOfChoice2, int/string destination2 ...);
 ```
