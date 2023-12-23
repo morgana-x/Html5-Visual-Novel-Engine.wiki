@@ -92,6 +92,23 @@ Plays a sound at the given location, relative to the sound/ folder
 ```py
 play_sound(string path);
 ```
+# stop_sound
+Stops all sounds
+```py
+stop_sound();
+```
+
+# play_music
+Plays a song relative to "sound/music/"
+```py
+play_music(string path);
+```
+
+# stop_music
+Stops the current song
+```py
+stop_music();
+```
 
 # clear_dialouge
 Clears all dialogue data, not recommended to be used as it causes a flicker
