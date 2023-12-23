@@ -52,6 +52,16 @@ Changes the textbox's current text
 ```py
 set_text(string text);
 ```
+# set_variable
+Changes a variable which is also stored in the save file
+```py
+set_variable(string id, int/string value);
+```
+You can show it when using `set_text` by doing
+```
+set_text("Hello world! This variable is [var coolVariableId]");
+```
+The [var insertVariableIdHere] is replaced with the variable's value
 
 # set_emote
 Changes the textbox's character emotion
